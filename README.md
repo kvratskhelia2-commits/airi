@@ -513,4 +513,4 @@ Special thanks to all contributors for their contributions to Project AIRI ‚ù§Ô∏
     <source media="(prefers-color-scheme: light)" srcset="https://star-history.dera.page/svg?repos=moeru-ai/airi&type=Date" />
     <img alt="Star History Chart" src="https://star-history.dera.page/svg?repos=moeru-ai/airi&type=Date" />
   </picture>
-</a>
+</AI>
